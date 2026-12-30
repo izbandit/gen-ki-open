@@ -1,0 +1,7 @@
+[
+  {"id":"arithmetic-add", "prompt":"Answer with only the integer: 9 + 17", "expected":"26"},
+  {"id":"arithmetic-sub", "prompt":"Answer with only the integer: 38 - 9", "expected":"29"},
+  {"id":"format-yes", "prompt":"Answer only YES or NO: Is 18 greater than 7?", "expected":"YES"},
+  {"id":"format-no", "prompt":"Answer only YES or NO: Is 3 greater than 8?", "expected":"NO"},
+  {"id":"copy-token", "prompt":"Return exactly this token and nothing else: genki-check", "expected":"genki-check"}
+]
